@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-11-28T05:40:02.770Z",
+  "updatedAt": "2026-11-29T04:47:54.365Z",
   "projects": [
     {
       "slug": "authlib",
       "name": "Authlib",
       "latestVersion": "1.9.10",
-      "stars": 5465,
-      "monthlyDownloads": 149961771
+      "stars": 5466,
+      "monthlyDownloads": 149550079
     },
     {
       "slug": "joserfc",
       "name": "joserfc",
       "latestVersion": "1.8.0",
       "stars": 184,
-      "monthlyDownloads": 140786335
+      "monthlyDownloads": 140873634
     },
     {
       "slug": "otpauth",
       "name": "OTP Auth",
       "latestVersion": "2.2.2",
       "stars": 160,
-      "monthlyDownloads": 14554
+      "monthlyDownloads": 14235
     }
   ]
 }
